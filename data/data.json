@@ -5,112 +5,72 @@
       "MSFT": {
         "ticker": "MSFT",
         "name": "마이크로소프트",
-        "price": 464.485,
-        "prev_close": 461.84,
-        "change": 2.645,
-        "change_pct": 0.57,
+        "price": 459.47,
+        "prev_close": 462.17,
+        "change": -2.7,
+        "change_pct": -0.58,
         "high_52w": 554.7284,
         "low_52w": 351.488,
-        "volume_avg5": 8767641.0,
-        "volume_avg20": 23954795.0,
-        "volume_ratio": 0.366,
-        "rsi": 53.8,
+        "volume_avg5": 9289769.0,
+        "volume_avg20": 23561267.0,
+        "volume_ratio": 0.394,
+        "rsi": 62.5,
         "macd": {
-          "macd": -7.386,
-          "signal": -12.1929,
-          "hist": 4.8069
+          "macd": -6.8836,
+          "signal": -11.1606,
+          "hist": 4.277
         },
         "stochastic": {
-          "k": 94.6,
-          "d": 84.5
+          "k": 84.0,
+          "d": 85.4
         },
         "moving_averages": {
-          "ma5": 463.379,
-          "ma20": 453.3588,
-          "ma60": 497.9199,
-          "ma120": 485.3906,
-          "ma200": 450.0749
+          "ma5": 462.768,
+          "ma20": 452.3895,
+          "ma60": 496.7345,
+          "ma120": 485.9544,
+          "ma200": 450.3756
         },
         "support": [],
         "resistance": [
           554.73
         ],
-        "weekly_ma20": 496.1133,
-        "monthly_ma12": 447.0302,
+        "weekly_ma20": 495.8626,
+        "monthly_ma12": 446.6123,
         "financials": {
-          "market_cap": 3449355763712,
-          "pe_ratio": 24.242432,
-          "forward_pe": 19.171562,
-          "pb_ratio": 7.3319283,
-          "eps": 19.16,
-          "dividend_yield": 0.85,
-          "revenue": 346444988416,
-          "net_income": 142630993920,
-          "operating_margin": 0.47104,
-          "profit_margin": 0.41169998,
-          "debt_to_equity": 28.465,
-          "current_ratio": 1.225,
-          "roe": 0.34221,
-          "short_ratio": 2.64,
-          "analyst_target": 635.32465,
-          "analyst_rating": 1.34483,
-          "earnings_date": "1793217600",
-          "sector": "Technology",
-          "industry": "Software - Infrastructure",
-          "description": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tool"
+          "market_cap": null,
+          "pe_ratio": null,
+          "forward_pe": null,
+          "pb_ratio": null,
+          "eps": null,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
+          "short_ratio": null,
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
-        "institutional": [
-          {
-            "holder": "Blackrock Inc.",
-            "shares": 607119181,
-            "pct": 0.0
-          },
-          {
-            "holder": "Vanguard Capital Management LLC",
-            "shares": 486084806,
-            "pct": 0.0
-          },
-          {
-            "holder": "State Street Corporation",
-            "shares": 320715997,
-            "pct": 0.0
-          }
-        ],
-        "insider": [
-          {
-            "name": "STANTON JOHN W.",
-            "transaction": "",
-            "shares": 137,
-            "value": 0
-          },
-          {
-            "name": "LIST-STOLL TERI L.",
-            "transaction": "",
-            "shares": 137,
-            "value": 0
-          },
-          {
-            "name": "SCHARF CHARLES W",
-            "transaction": "",
-            "shares": 137,
-            "value": 0
-          }
-        ],
-        "options": {
-          "call_volume": 4293,
-          "put_volume": 3064,
-          "call_put_ratio": 1.4,
-          "expiry": "2026-12-30"
-        },
+        "institutional": [],
+        "insider": [],
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "Microsoft's AI chief makes 15 bold predictions for 2027",
-          "$500,000 In The S&P 500: All At Once Or Over 12 Months?",
-          "Nebius Stock Fell 10.4% in One Week. Is the Selloff Over Just Yet?",
-          "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
-          "Musk, Altman and Amodei to Face Congress Over AI Regulation"
+          "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+          "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
+          "Who Will Use The 100,000 Robots Made Next Year?",
+          "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
+          "‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand"
         ],
-        "collected_at": "2026-12-30T14:56:09.736245",
+        "collected_at": "2026-12-31T15:08:57.580372",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -127,9 +87,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 464.49 vs 일봉 MA20 453.36 → 상승 · RSI 53.80(중립) · MACD 상승 · Stoch %K/%D 94.60/84.50(상승)",
-          "weeklyChart": "현재가 464.49 vs 주간 MA20(20주선) 496.11 → 하락 · 거래량(5일/20일) 비율 0.37(감소)",
-          "monthlyChart": "현재가 464.49 vs 월간 MA12(12개월선) 447.03 → 상승",
+          "dailyChart": "현재가 459.47 vs 일봉 MA20 452.39 → 상승 · RSI 62.50(중립) · MACD 상승 · Stoch %K/%D 84.00/85.40(하락)",
+          "weeklyChart": "현재가 459.47 vs 주간 MA20(20주선) 495.86 → 하락 · 거래량(5일/20일) 비율 0.39(감소)",
+          "monthlyChart": "현재가 459.47 vs 월간 MA12(12개월선) 446.61 → 상승",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -139,122 +99,82 @@
           "target1y": "(분석 준비 중)",
           "bullCase": "(분석 준비 중)",
           "bearCase": "(분석 준비 중)",
-          "opinion": "매수",
-          "opinionClass": "op-buy",
-          "opinionProb": 70,
-          "opinionSimple": "전체적으로 나쁘지 않은 흐름이라 매수 쪽으로 보여요. 다만 거래량이 적어서 힘은 약한 편이에요.",
-          "opinionSummary": "기술 신호 4/5 상승 (일봉↑, 주봉↓, 월봉↑, MACD↑, 스토캐스틱↑) → 매수 (확신도 70%). 다만 거래량이 평균보다 줄어 추세 힘은 약한 편."
+          "opinion": "보유",
+          "opinionClass": "op-hold",
+          "opinionProb": 50,
+          "opinionSimple": "오를지 내릴지 신호가 엇갈리고 있어서, 지금은 서두르지 않고 지켜보는 게 좋아요.",
+          "opinionSummary": "기술 신호 3/5 상승 (일봉↑, 주봉↓, 월봉↑, MACD↑, 스토캐스틱↓) → 보유 (확신도 50%)."
         }
       },
       "NVDA": {
         "ticker": "NVDA",
         "name": "엔비디아",
-        "price": 138.74,
-        "prev_close": 140.11,
-        "change": -1.37,
-        "change_pct": -0.98,
+        "price": 136.19,
+        "prev_close": 136.67,
+        "change": -0.48,
+        "change_pct": -0.35,
         "high_52w": 238.8582,
         "low_52w": 119.22,
-        "volume_avg5": 124511411.0,
-        "volume_avg20": 243398038.0,
-        "volume_ratio": 0.512,
-        "rsi": 55.3,
+        "volume_avg5": 115228318.0,
+        "volume_avg20": 240771185.0,
+        "volume_ratio": 0.479,
+        "rsi": 60.3,
         "macd": {
-          "macd": -5.4962,
-          "signal": -8.5745,
-          "hist": 3.0783
+          "macd": -5.3841,
+          "signal": -7.9629,
+          "hist": 2.5787
         },
         "stochastic": {
-          "k": 74.0,
-          "d": 79.4
+          "k": 64.8,
+          "d": 70.1
         },
         "moving_averages": {
-          "ma5": 140.668,
-          "ma20": 135.6285,
-          "ma60": 173.026,
-          "ma120": 194.7749,
-          "ma200": 196.942
+          "ma5": 139.33,
+          "ma20": 134.7485,
+          "ma60": 171.2804,
+          "ma120": 194.2011,
+          "ma200": 196.7064
         },
         "support": [],
         "resistance": [
           238.86
         ],
-        "weekly_ma20": 186.4629,
-        "monthly_ma12": 191.0857,
+        "weekly_ma20": 186.3354,
+        "monthly_ma12": 190.8732,
         "financials": {
-          "market_cap": 3329279918080,
-          "pe_ratio": 14.900106,
-          "forward_pe": 8.336223,
-          "pb_ratio": 12.517596,
-          "eps": 9.31,
-          "dividend_yield": 0.71,
-          "revenue": 361808003072,
-          "net_income": 226256994304,
-          "operating_margin": 0.66082,
-          "profit_margin": 0.62535,
-          "debt_to_equity": 14.517,
-          "current_ratio": 4.084,
-          "roe": 1.17364,
-          "short_ratio": 1.1,
-          "analyst_target": 231.90237,
-          "analyst_rating": 1.66154,
-          "earnings_date": "1794949200",
-          "sector": "Technology",
-          "industry": "Semiconductors",
-          "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and n"
+          "market_cap": null,
+          "pe_ratio": null,
+          "forward_pe": null,
+          "pb_ratio": null,
+          "eps": null,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
+          "short_ratio": null,
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
-        "institutional": [
-          {
-            "holder": "Blackrock Inc.",
-            "shares": 1940885915,
-            "pct": 0.0
-          },
-          {
-            "holder": "Vanguard Capital Management LLC",
-            "shares": 1540600742,
-            "pct": 0.0
-          },
-          {
-            "holder": "State Street Corporation",
-            "shares": 1025075347,
-            "pct": 0.0
-          }
-        ],
-        "insider": [
-          {
-            "name": "HUDSON BEACH DAWN E",
-            "transaction": "",
-            "shares": 35000,
-            "value": 0
-          },
-          {
-            "name": "HUANG JEN-HSUN",
-            "transaction": "",
-            "shares": 933000,
-            "value": 0
-          },
-          {
-            "name": "TETER TIMOTHY S",
-            "transaction": "",
-            "shares": 30463,
-            "value": 3915375
-          }
-        ],
-        "options": {
-          "call_volume": 139522,
-          "put_volume": 99908,
-          "call_put_ratio": 1.4,
-          "expiry": "2026-12-30"
-        },
+        "institutional": [],
+        "insider": [],
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "In a record year for inflows, who were 2026's biggest ETF winners?",
-          "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-          "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-          "This Key Market Metric Just Flipped Green",
-          "Could Rivian Stock Set You Up for Life Now That the R2 Is Its Best Seller?"
+          "Growth stocks got punched in the mouth in 2026. Don't count them out.",
+          "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+          "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
+          "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion",
+          "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?"
         ],
-        "collected_at": "2026-12-30T14:56:11.310883",
+        "collected_at": "2026-12-31T15:08:58.757240",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -271,9 +191,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 138.74 vs 일봉 MA20 135.63 → 상승 · RSI 55.30(중립) · MACD 상승 · Stoch %K/%D 74.00/79.40(하락)",
-          "weeklyChart": "현재가 138.74 vs 주간 MA20(20주선) 186.46 → 하락 · 거래량(5일/20일) 비율 0.51(감소)",
-          "monthlyChart": "현재가 138.74 vs 월간 MA12(12개월선) 191.09 → 하락",
+          "dailyChart": "현재가 136.19 vs 일봉 MA20 134.75 → 상승 · RSI 60.30(중립) · MACD 상승 · Stoch %K/%D 64.80/70.10(하락)",
+          "weeklyChart": "현재가 136.19 vs 주간 MA20(20주선) 186.34 → 하락 · 거래량(5일/20일) 비율 0.48(감소)",
+          "monthlyChart": "현재가 136.19 vs 월간 MA12(12개월선) 190.87 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -293,112 +213,72 @@
       "GOOGL": {
         "ticker": "GOOGL",
         "name": "알파벳(구글)",
-        "price": 284.285,
-        "prev_close": 285.55,
-        "change": -1.265,
-        "change_pct": -0.44,
+        "price": 281.15,
+        "prev_close": 282.05,
+        "change": -0.9,
+        "change_pct": -0.32,
         "high_52w": 401.8112,
         "low_52w": 262.57,
-        "volume_avg5": 15098783.0,
-        "volume_avg20": 29579246.0,
-        "volume_ratio": 0.51,
-        "rsi": 51.4,
+        "volume_avg5": 15353597.0,
+        "volume_avg20": 28846209.0,
+        "volume_ratio": 0.532,
+        "rsi": 58.7,
         "macd": {
-          "macd": -0.5107,
-          "signal": -2.4497,
-          "hist": 1.9391
+          "macd": -0.8923,
+          "signal": -2.1668,
+          "hist": 1.2744
         },
         "stochastic": {
-          "k": 67.1,
-          "d": 73.4
+          "k": 58.8,
+          "d": 63.5
         },
         "moving_averages": {
-          "ma5": 288.465,
-          "ma20": 282.1853,
-          "ma60": 298.8882,
-          "ma120": 321.8045,
-          "ma200": 333.2099
+          "ma5": 286.364,
+          "ma20": 281.5608,
+          "ma60": 297.7466,
+          "ma120": 321.1954,
+          "ma200": 333.053
         },
         "support": [],
         "resistance": [
           299.75
         ],
-        "weekly_ma20": 311.3988,
-        "monthly_ma12": 329.3836,
+        "weekly_ma20": 311.2421,
+        "monthly_ma12": 329.1223,
         "financials": {
-          "market_cap": 3494077530112,
-          "pe_ratio": 14.841253,
-          "forward_pe": 18.375975,
-          "pb_ratio": 5.2978787,
-          "eps": 19.15,
-          "dividend_yield": 0.31,
-          "revenue": 471097999360,
-          "net_income": 235310006272,
-          "operating_margin": 0.33321,
-          "profit_margin": 0.50031,
-          "debt_to_equity": 22.187,
-          "current_ratio": 2.786,
-          "roe": 0.44286,
-          "short_ratio": 2.35,
-          "analyst_target": 393.43787,
-          "analyst_rating": 1.40984,
-          "earnings_date": "1793217600",
-          "sector": "Communication Services",
-          "industry": "Internet Content & Information",
-          "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ad"
+          "market_cap": null,
+          "pe_ratio": null,
+          "forward_pe": null,
+          "pb_ratio": null,
+          "eps": null,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
+          "short_ratio": null,
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
-        "institutional": [
-          {
-            "holder": "Blackrock Inc.",
-            "shares": 459026815,
-            "pct": 0.0
-          },
-          {
-            "holder": "Vanguard Capital Management LLC",
-            "shares": 384829054,
-            "pct": 0.0
-          },
-          {
-            "holder": "FMR, LLC",
-            "shares": 247668909,
-            "pct": 0.0
-          }
-        ],
-        "insider": [
-          {
-            "name": "SHRIRAM KAVITARK RAM",
-            "transaction": "",
-            "shares": 39460,
-            "value": 0
-          },
-          {
-            "name": "SHRIRAM KAVITARK RAM",
-            "transaction": "",
-            "shares": 396700,
-            "value": 0
-          },
-          {
-            "name": "SERGEY BRIN",
-            "transaction": "",
-            "shares": 673200,
-            "value": 0
-          }
-        ],
-        "options": {
-          "call_volume": 5247,
-          "put_volume": 6543,
-          "call_put_ratio": 0.8,
-          "expiry": "2026-12-30"
-        },
+        "institutional": [],
+        "insider": [],
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "Stock market today: Dow, S&P 500, Nasdaq waver with Fed minutes, Santa Claus rally in focus",
-          "Prediction: This Magnificent Seven Stock Will Beat the Market in 2027",
-          "‘That Could Be Very Bad for Anthropic,’ Says Ed Yardeni. The Stock Has Soared 67% in a Month. Here’s the New Threat He Sees",
-          "Opinion: AI Will Create Companies “Bigger Than Apple, Bigger Than NVIDIA.” Today’s Giants Aren’t Guaranteed to Stay on Top",
-          "$1 Million In SPY Since 2003: Held, $11.8M. Sold After Weak Januaries, $4.3M"
+          "A hacker stole Gemini AI code from Google. What comes next?",
+          "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
+          "Whitney Tilson Lost Money Shorting Tesla More Than a Decade Ago. Now the Former Hedge Fund Manager Likes That the Stock Is Down 13% This Year",
+          "Retiring From Microsoft? Don't Roll Your Shares Over Yet",
+          "Why the NSA's public warning on encryption is so out of the ordinary"
         ],
-        "collected_at": "2026-12-30T14:56:12.718833",
+        "collected_at": "2026-12-31T15:09:00.092384",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -415,9 +295,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 284.29 vs 일봉 MA20 282.19 → 상승 · RSI 51.40(중립) · MACD 상승 · Stoch %K/%D 67.10/73.40(하락)",
-          "weeklyChart": "현재가 284.29 vs 주간 MA20(20주선) 311.40 → 하락 · 거래량(5일/20일) 비율 0.51(감소)",
-          "monthlyChart": "현재가 284.29 vs 월간 MA12(12개월선) 329.38 → 하락",
+          "dailyChart": "현재가 281.15 vs 일봉 MA20 281.56 → 하락 · RSI 58.70(중립) · MACD 상승 · Stoch %K/%D 58.80/63.50(하락)",
+          "weeklyChart": "현재가 281.15 vs 주간 MA20(20주선) 311.24 → 하락 · 거래량(5일/20일) 비율 0.53(감소)",
+          "monthlyChart": "현재가 281.15 vs 월간 MA12(12개월선) 329.12 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -427,122 +307,82 @@
           "target1y": "(분석 준비 중)",
           "bullCase": "(분석 준비 중)",
           "bearCase": "(분석 준비 중)",
-          "opinion": "보유",
-          "opinionClass": "op-hold",
-          "opinionProb": 50,
-          "opinionSimple": "오를지 내릴지 신호가 엇갈리고 있어서, 지금은 서두르지 않고 지켜보는 게 좋아요.",
-          "opinionSummary": "기술 신호 2/5 상승 (일봉↑, 주봉↓, 월봉↓, MACD↑, 스토캐스틱↓) → 보유 (확신도 50%)."
+          "opinion": "매도",
+          "opinionClass": "op-sell",
+          "opinionProb": 70,
+          "opinionSimple": "전체적으로 좋지 않은 흐름이라 매도 쪽으로 보여요. 다만 거래량이 적어서 힘은 약한 편이에요.",
+          "opinionSummary": "기술 신호 1/5 상승 (일봉↓, 주봉↓, 월봉↓, MACD↑, 스토캐스틱↓) → 매도 (확신도 70%). 다만 거래량이 평균보다 줄어 추세 힘은 약한 편."
         }
       },
       "AVGO": {
         "ticker": "AVGO",
         "name": "브로드컴",
-        "price": 399.765,
-        "prev_close": 397.98,
-        "change": 1.785,
-        "change_pct": 0.45,
+        "price": 391.11,
+        "prev_close": 393.69,
+        "change": -2.58,
+        "change_pct": -0.66,
         "high_52w": 479.0515,
         "low_52w": 290.9932,
-        "volume_avg5": 11855974.0,
-        "volume_avg20": 31389889.0,
-        "volume_ratio": 0.378,
-        "rsi": 83.4,
+        "volume_avg5": 11396915.0,
+        "volume_avg20": 31302099.0,
+        "volume_ratio": 0.364,
+        "rsi": 77.7,
         "macd": {
-          "macd": 19.3362,
-          "signal": 14.995,
-          "hist": 4.3412
+          "macd": 18.0815,
+          "signal": 15.5347,
+          "hist": 2.5468
         },
         "stochastic": {
-          "k": 93.0,
-          "d": 94.9
+          "k": 81.1,
+          "d": 86.4
         },
         "moving_averages": {
-          "ma5": 399.979,
-          "ma20": 361.6493,
-          "ma60": 343.4495,
-          "ma120": 358.5178,
-          "ma200": 369.1482
+          "ma5": 397.056,
+          "ma20": 363.9144,
+          "ma60": 343.6147,
+          "ma120": 358.5377,
+          "ma200": 369.4785
         },
         "support": [
           290.99
         ],
         "resistance": [],
-        "weekly_ma20": 348.035,
-        "monthly_ma12": 362.1971,
+        "weekly_ma20": 347.6022,
+        "monthly_ma12": 361.4759,
         "financials": {
-          "market_cap": 1912466440192,
-          "pe_ratio": 42.939312,
-          "forward_pe": 12.975781,
-          "pb_ratio": 17.001871,
-          "eps": 9.31,
-          "dividend_yield": 0.72,
-          "revenue": 106530996224,
-          "net_income": 45466001408,
-          "operating_margin": 0.51745,
-          "profit_margin": 0.42679,
-          "debt_to_equity": 51.901,
-          "current_ratio": 2.937,
-          "roe": 0.46925,
-          "short_ratio": 1.95,
-          "analyst_target": 502.06512,
-          "analyst_rating": 1.29412,
-          "earnings_date": "1804107600",
-          "sector": "Technology",
-          "industry": "Semiconductors",
-          "description": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. It operates through Semiconductor Solutions and Infrastructure Software segments. The company offers networking connectivity, such as custom silicon solutions, ethernet "
+          "market_cap": null,
+          "pe_ratio": null,
+          "forward_pe": null,
+          "pb_ratio": null,
+          "eps": null,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
+          "short_ratio": null,
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
-        "institutional": [
-          {
-            "holder": "Blackrock Inc.",
-            "shares": 395562035,
-            "pct": 0.0
-          },
-          {
-            "holder": "Vanguard Capital Management LLC",
-            "shares": 311341423,
-            "pct": 0.0
-          },
-          {
-            "holder": "State Street Corporation",
-            "shares": 201032203,
-            "pct": 0.0
-          }
-        ],
-        "insider": [
-          {
-            "name": "TAN HOCK E",
-            "transaction": "",
-            "shares": 43836,
-            "value": 17212647
-          },
-          {
-            "name": "BRAZEAL MARK DAVID",
-            "transaction": "",
-            "shares": 12657,
-            "value": 5047232
-          },
-          {
-            "name": "O TOOLE AMIE THUENER",
-            "transaction": "",
-            "shares": 787,
-            "value": 310228
-          }
-        ],
-        "options": {
-          "call_volume": 8288,
-          "put_volume": 4895,
-          "call_put_ratio": 1.69,
-          "expiry": "2026-12-30"
-        },
+        "institutional": [],
+        "insider": [],
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
-          "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-          "How Does Qualcomm Stock Do In A Market Crash?",
-          "Sandisk Stock Carries More Memory-Price Risk Than Micron",
-          "‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES"
+          "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
+          "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion",
+          "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?",
+          "3 AI Stocks That Could Double by 2028",
+          "Server Supply, Not PCs, Could Lift Intel Stock"
         ],
-        "collected_at": "2026-12-30T14:56:14.259137",
+        "collected_at": "2026-12-31T15:09:01.333527",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -559,9 +399,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 399.76 vs 일봉 MA20 361.65 → 상승 · RSI 83.40(과매수) · MACD 상승 · Stoch %K/%D 93.00/94.90(하락)",
-          "weeklyChart": "현재가 399.76 vs 주간 MA20(20주선) 348.04 → 상승 · 거래량(5일/20일) 비율 0.38(감소)",
-          "monthlyChart": "현재가 399.76 vs 월간 MA12(12개월선) 362.20 → 상승",
+          "dailyChart": "현재가 391.11 vs 일봉 MA20 363.91 → 상승 · RSI 77.70(과매수) · MACD 상승 · Stoch %K/%D 81.10/86.40(하락)",
+          "weeklyChart": "현재가 391.11 vs 주간 MA20(20주선) 347.60 → 상승 · 거래량(5일/20일) 비율 0.36(감소)",
+          "monthlyChart": "현재가 391.11 vs 월간 MA12(12개월선) 361.48 → 상승",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -581,112 +421,72 @@
       "TSM": {
         "ticker": "TSM",
         "name": "TSMC",
-        "price": 347.4896,
-        "prev_close": 342.59,
-        "change": 4.8996,
-        "change_pct": 1.43,
+        "price": 340.5204,
+        "prev_close": 341.38,
+        "change": -0.8596,
+        "change_pct": -0.25,
         "high_52w": 484.2918,
-        "low_52w": 296.32,
-        "volume_avg5": 5979057.0,
-        "volume_avg20": 11666869.0,
-        "volume_ratio": 0.512,
-        "rsi": 53.3,
+        "low_52w": 300.5831,
+        "volume_avg5": 5815725.0,
+        "volume_avg20": 11595616.0,
+        "volume_ratio": 0.502,
+        "rsi": 59.2,
         "macd": {
-          "macd": -5.9408,
-          "signal": -8.7153,
-          "hist": 2.7745
+          "macd": -6.3514,
+          "signal": -8.3205,
+          "hist": 1.9691
         },
         "stochastic": {
-          "k": 65.9,
-          "d": 62.7
+          "k": 50.7,
+          "d": 52.8
         },
         "moving_averages": {
-          "ma5": 347.2139,
-          "ma20": 345.0456,
-          "ma60": 382.7812,
-          "ma120": 402.5048,
-          "ma200": 399.914
+          "ma5": 344.1261,
+          "ma20": 343.2932,
+          "ma60": 380.3413,
+          "ma120": 401.7986,
+          "ma200": 399.8702
         },
         "support": [],
         "resistance": [
           484.29
         ],
-        "weekly_ma20": 395.4314,
-        "monthly_ma12": 391.8016,
+        "weekly_ma20": 395.083,
+        "monthly_ma12": 391.2208,
         "financials": {
-          "market_cap": 1802245373952,
-          "pe_ratio": 22.520388,
-          "forward_pe": 14.834432,
-          "pb_ratio": 66.746376,
-          "eps": 15.43,
-          "dividend_yield": 1.18,
-          "revenue": 4944817553408,
-          "net_income": 2527571476480,
-          "operating_margin": 0.57961,
-          "profit_margin": 0.51116,
-          "debt_to_equity": 15.188,
-          "current_ratio": 2.584,
-          "roe": 0.4186,
-          "short_ratio": 1.87,
-          "analyst_target": 592.09296,
+          "market_cap": null,
+          "pe_ratio": null,
+          "forward_pe": null,
+          "pb_ratio": null,
+          "eps": null,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
+          "short_ratio": null,
+          "analyst_target": null,
           "analyst_rating": null,
-          "earnings_date": "1799933400",
-          "sector": "Technology",
-          "industry": "Semiconductors",
-          "description": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer"
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
-        "institutional": [
-          {
-            "holder": "FMR, LLC",
-            "shares": 65370233,
-            "pct": 0.0
-          },
-          {
-            "holder": "Capital World Investors",
-            "shares": 33796063,
-            "pct": 0.0
-          },
-          {
-            "holder": "Sanders Capital, LLC",
-            "shares": 24455974,
-            "pct": 0.0
-          }
-        ],
-        "insider": [
-          {
-            "name": "BURNS URSULA M",
-            "transaction": "",
-            "shares": 1375,
-            "value": 500039
-          },
-          {
-            "name": "SPLINTER MICHAEL R",
-            "transaction": "",
-            "shares": 840,
-            "value": 299880
-          },
-          {
-            "name": "TIEN BOR-ZEN",
-            "transaction": "",
-            "shares": 15,
-            "value": 5850
-          }
-        ],
-        "options": {
-          "call_volume": 3794,
-          "put_volume": 1410,
-          "call_put_ratio": 2.69,
-          "expiry": "2026-12-31"
-        },
+        "institutional": [],
+        "insider": [],
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
-          "‘You Can’t Put the Genie Back in the Bottle,’ Says Dan Ives. NVIDIA Is Down 24% This Year as Megaspeed Questions Linger Before CES",
-          "TSMC Is Up 13% in 2026 Despite a Late-Year Slide. The Chip Stock Correction “Now Looks Complete,” per Mike Wilson",
-          "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
-          "TSMC Could Spend $85 Billion in 2027, and Chip Equipment Stocks Are Crashing Anyway"
+          "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
+          "Astera Labs and Intel Are Down 55%+ From Their Highs: Which Is the Better Buy?",
+          "Advanced Micro Devices vs. Taiwan Semiconductor Manufacturing: Which Stock Is a Better Buy for 2027?",
+          "China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC Are Exposed",
+          "The Zacks Analyst Blog Highlights Sanmina, Taiwan, Adobe and Applied Materials"
         ],
-        "collected_at": "2026-12-30T14:56:16.085778",
+        "collected_at": "2026-12-31T15:09:02.624490",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -703,9 +503,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 347.49 vs 일봉 MA20 345.05 → 상승 · RSI 53.30(중립) · MACD 상승 · Stoch %K/%D 65.90/62.70(상승)",
-          "weeklyChart": "현재가 347.49 vs 주간 MA20(20주선) 395.43 → 하락 · 거래량(5일/20일) 비율 0.51(감소)",
-          "monthlyChart": "현재가 347.49 vs 월간 MA12(12개월선) 391.80 → 하락",
+          "dailyChart": "현재가 340.52 vs 일봉 MA20 343.29 → 하락 · RSI 59.20(중립) · MACD 상승 · Stoch %K/%D 50.70/52.80(하락)",
+          "weeklyChart": "현재가 340.52 vs 주간 MA20(20주선) 395.08 → 하락 · 거래량(5일/20일) 비율 0.50(감소)",
+          "monthlyChart": "현재가 340.52 vs 월간 MA12(12개월선) 391.22 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -715,41 +515,41 @@
           "target1y": "(분석 준비 중)",
           "bullCase": "(분석 준비 중)",
           "bearCase": "(분석 준비 중)",
-          "opinion": "보유",
-          "opinionClass": "op-hold",
-          "opinionProb": 50,
-          "opinionSimple": "오를지 내릴지 신호가 엇갈리고 있어서, 지금은 서두르지 않고 지켜보는 게 좋아요.",
-          "opinionSummary": "기술 신호 3/5 상승 (일봉↑, 주봉↓, 월봉↓, MACD↑, 스토캐스틱↑) → 보유 (확신도 50%)."
+          "opinion": "매도",
+          "opinionClass": "op-sell",
+          "opinionProb": 70,
+          "opinionSimple": "전체적으로 좋지 않은 흐름이라 매도 쪽으로 보여요. 다만 거래량이 적어서 힘은 약한 편이에요.",
+          "opinionSummary": "기술 신호 1/5 상승 (일봉↓, 주봉↓, 월봉↓, MACD↑, 스토캐스틱↓) → 매도 (확신도 70%). 다만 거래량이 평균보다 줄어 추세 힘은 약한 편."
         }
       },
       "TSLA": {
         "ticker": "TSLA",
         "name": "테슬라",
-        "price": 386.38,
-        "prev_close": 384.24,
-        "change": 2.14,
-        "change_pct": 0.56,
-        "high_52w": 454.43,
+        "price": 388.14,
+        "prev_close": 387.54,
+        "change": 0.6,
+        "change_pct": 0.15,
+        "high_52w": 451.67,
         "low_52w": 298.32,
-        "volume_avg5": 15116130.0,
-        "volume_avg20": 30402358.0,
-        "volume_ratio": 0.497,
-        "rsi": 77.5,
+        "volume_avg5": 15018700.0,
+        "volume_avg20": 30118055.0,
+        "volume_ratio": 0.499,
+        "rsi": 79.3,
         "macd": {
-          "macd": 1.4507,
-          "signal": 0.062,
-          "hist": 1.3887
+          "macd": 1.7074,
+          "signal": 0.4059,
+          "hist": 1.3015
         },
         "stochastic": {
-          "k": 68.3,
-          "d": 66.9
+          "k": 71.2,
+          "d": 68.8
         },
         "moving_averages": {
-          "ma5": 388.798,
-          "ma20": 381.412,
-          "ma60": 382.3582,
-          "ma120": 367.4909,
-          "ma200": 378.791
+          "ma5": 387.854,
+          "ma20": 379.6475,
+          "ma60": 382.5018,
+          "ma120": 367.4454,
+          "ma200": 378.7412
         },
         "support": [
           352.84,
@@ -758,82 +558,42 @@
         "resistance": [
           407.46
         ],
-        "weekly_ma20": 373.743,
-        "monthly_ma12": 389.715,
+        "weekly_ma20": 373.831,
+        "monthly_ma12": 389.8617,
         "financials": {
-          "market_cap": 1527266672640,
-          "pe_ratio": 424.5934,
-          "forward_pe": 178.85396,
-          "pb_ratio": 17.105543,
-          "eps": 0.91,
-          "dividend_yield": 0.0,
-          "revenue": 103569997824,
-          "net_income": 3220000000,
-          "operating_margin": 0.03403,
-          "profit_margin": 0.031070001,
-          "debt_to_equity": 18.295,
-          "current_ratio": 1.739,
-          "roe": 0.03844,
-          "short_ratio": 1.61,
-          "analyst_target": 407.37326,
-          "analyst_rating": 2.31915,
-          "earnings_date": "1792612800",
-          "sector": "Consumer Cyclical",
-          "industry": "Auto Manufacturers",
-          "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as "
+          "market_cap": null,
+          "pe_ratio": null,
+          "forward_pe": null,
+          "pb_ratio": null,
+          "eps": null,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
+          "short_ratio": null,
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
-        "institutional": [
-          {
-            "holder": "Blackrock Inc.",
-            "shares": 214215472,
-            "pct": 0.0
-          },
-          {
-            "holder": "Vanguard Capital Management LLC",
-            "shares": 184661728,
-            "pct": 0.0
-          },
-          {
-            "holder": "State Street Corporation",
-            "shares": 118773869,
-            "pct": 0.0
-          }
-        ],
-        "insider": [
-          {
-            "name": "ZHU XIAOTONG",
-            "transaction": "",
-            "shares": 50000,
-            "value": 7180500
-          },
-          {
-            "name": "ZHU XIAOTONG",
-            "transaction": "",
-            "shares": 32970,
-            "value": 12023046
-          },
-          {
-            "name": "DENHOLM ROBYN M",
-            "transaction": "",
-            "shares": 49387,
-            "value": 6213378
-          }
-        ],
-        "options": {
-          "call_volume": 91180,
-          "put_volume": 36729,
-          "call_put_ratio": 2.48,
-          "expiry": "2026-12-30"
-        },
+        "institutional": [],
+        "insider": [],
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "Elon Musk just revealed what makes Tesla and SpaceX different from other companies",
-          "Tesla is on the cusp of record annual sales after 2 years of declines",
-          "Cathie Wood’s Flagship Fund Still Makes Tesla Its Biggest Bet. The Stock Is Down 14% This Year, but Baird Sees Two 2027 Catalysts",
-          "$1 Million In SPY Since 2003: Held, $11.8M. Sold After Weak Januaries, $4.3M",
-          "Is Tesla Stock a Buy Below $400 Without a SpaceX Deal? Here's My Honest Take."
+          "Whitney Tilson Lost Money Shorting Tesla More Than a Decade Ago. Now the Former Hedge Fund Manager Likes That the Stock Is Down 13% This Year",
+          "Who Will Use The 100,000 Robots Made Next Year?",
+          "‘I Cut Them Off,’ Says Elon Musk. Anthropic Stock Is Up 43% in a Month. Here’s What It Means for a 62-Year-Old With $150,000 in Anthropic",
+          "Musk: “Solid State Transformers Are the Future.” Tesla’s Powercore Wants a Piece of the AI Data Center Build",
+          "Tesla 2027 valuation stress test: momentum rebuilds but premium remains demanding"
         ],
-        "collected_at": "2026-12-30T14:56:17.549838",
+        "collected_at": "2026-12-31T15:09:03.777825",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -850,9 +610,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 386.38 vs 일봉 MA20 381.41 → 상승 · RSI 77.50(과매수) · MACD 상승 · Stoch %K/%D 68.30/66.90(상승)",
-          "weeklyChart": "현재가 386.38 vs 주간 MA20(20주선) 373.74 → 상승 · 거래량(5일/20일) 비율 0.50(감소)",
-          "monthlyChart": "현재가 386.38 vs 월간 MA12(12개월선) 389.71 → 하락",
+          "dailyChart": "현재가 388.14 vs 일봉 MA20 379.65 → 상승 · RSI 79.30(과매수) · MACD 상승 · Stoch %K/%D 71.20/68.80(상승)",
+          "weeklyChart": "현재가 388.14 vs 주간 MA20(20주선) 373.83 → 상승 · 거래량(5일/20일) 비율 0.50(감소)",
+          "monthlyChart": "현재가 388.14 vs 월간 MA12(12개월선) 389.86 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -872,45 +632,45 @@
       "IVV": {
         "ticker": "IVV",
         "name": "아이셰어즈 S&P500 ETF",
-        "price": 739.14,
-        "prev_close": 738.94,
-        "change": 0.2,
-        "change_pct": 0.03,
+        "price": 729.5201,
+        "prev_close": 732.42,
+        "change": -2.8999,
+        "change_pct": -0.4,
         "high_52w": 779.4579,
         "low_52w": 628.9177,
-        "volume_avg5": 3507923.0,
-        "volume_avg20": 9266371.0,
-        "volume_ratio": 0.379,
-        "rsi": 56.9,
+        "volume_avg5": 3384386.0,
+        "volume_avg20": 9197866.0,
+        "volume_ratio": 0.368,
+        "rsi": 64.0,
         "macd": {
-          "macd": 1.4316,
-          "signal": -2.7702,
-          "hist": 4.2018
+          "macd": 0.7693,
+          "signal": -2.1481,
+          "hist": 2.9174
         },
         "stochastic": {
-          "k": 92.6,
-          "d": 93.8
+          "k": 75.2,
+          "d": 82.6
         },
         "moving_averages": {
-          "ma5": 739.892,
-          "ma20": 724.2757,
-          "ma60": 743.6253,
-          "ma120": 751.9157,
-          "ma200": 736.6422
+          "ma5": 737.022,
+          "ma20": 723.4524,
+          "ma60": 742.681,
+          "ma120": 751.7102,
+          "ma200": 736.928
         },
         "support": [],
         "resistance": [
           779.46
         ],
-        "weekly_ma20": 749.1208,
-        "monthly_ma12": 727.3151,
+        "weekly_ma20": 748.6398,
+        "monthly_ma12": 726.5135,
         "financials": {
           "market_cap": null,
-          "pe_ratio": 22.327507,
+          "pe_ratio": null,
           "forward_pe": null,
-          "pb_ratio": 1.7154077,
+          "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 1.14,
+          "dividend_yield": null,
           "revenue": null,
           "net_income": null,
           "operating_margin": null,
@@ -924,25 +684,20 @@
           "earnings_date": "",
           "sector": "",
           "industry": "",
-          "description": "The fund seeks to track the investment results of the S&P 500 (the “underlying index”), which measures the performance of the large-capitalization sector of the U.S. equity market, as determined by S&P Dow Jones Indices LLC (the “index provider” or “SPDJI”). The underlying index consists of securiti"
+          "description": ""
         },
         "institutional": [],
         "insider": [],
-        "options": {
-          "call_volume": 203,
-          "put_volume": 85,
-          "call_put_ratio": 2.39,
-          "expiry": "2026-12-31"
-        },
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
+          "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
+          "Exchange-Traded Funds Lower as US Equities Drop After Midday",
           "Exchange-Traded Funds Lower as US Equities Fall After Midday",
           "One of Vanguard’s Smallest Factor ETFs Was Built for Investors Who Want Smaller Swings. It Has Averaged About 9.8% a Year Since 2018",
-          "Warren Buffett Wanted a Moat. This $12 Billion ETF Owns Only Companies Morningstar Says Have One, and Has Averaged About 13.8% a Year Since 2012",
-          "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-          "SCHD Doesn't Own Apple or Nvidia. Fidelity's High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016"
+          "ETFs' $2 Trillion Year, Give or Take a Hockey Team"
         ],
-        "collected_at": "2026-12-30T14:56:19.514788",
+        "collected_at": "2026-12-31T15:09:05.133965",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -959,9 +714,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 739.14 vs 일봉 MA20 724.28 → 상승 · RSI 56.90(중립) · MACD 상승 · Stoch %K/%D 92.60/93.80(하락)",
-          "weeklyChart": "현재가 739.14 vs 주간 MA20(20주선) 749.12 → 하락 · 거래량(5일/20일) 비율 0.38(감소)",
-          "monthlyChart": "현재가 739.14 vs 월간 MA12(12개월선) 727.32 → 상승",
+          "dailyChart": "현재가 729.52 vs 일봉 MA20 723.45 → 상승 · RSI 64.00(중립) · MACD 상승 · Stoch %K/%D 75.20/82.60(하락)",
+          "weeklyChart": "현재가 729.52 vs 주간 MA20(20주선) 748.64 → 하락 · 거래량(5일/20일) 비율 0.37(감소)",
+          "monthlyChart": "현재가 729.52 vs 월간 MA12(12개월선) 726.51 → 상승",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -981,31 +736,31 @@
       "SCHD": {
         "ticker": "SCHD",
         "name": "슈왑 미국 배당주 ETF",
-        "price": 34.9498,
-        "prev_close": 34.97,
-        "change": -0.0202,
-        "change_pct": -0.06,
+        "price": 34.625,
+        "prev_close": 34.71,
+        "change": -0.085,
+        "change_pct": -0.24,
         "high_52w": 35.925,
         "low_52w": 26.5607,
-        "volume_avg5": 18087434.0,
-        "volume_avg20": 27152819.0,
-        "volume_ratio": 0.666,
-        "rsi": 47.2,
+        "volume_avg5": 18350662.0,
+        "volume_avg20": 27065345.0,
+        "volume_ratio": 0.678,
+        "rsi": 53.8,
         "macd": {
-          "macd": 0.0097,
-          "signal": -0.1034,
-          "hist": 0.1131
+          "macd": -0.0016,
+          "signal": -0.0861,
+          "hist": 0.0845
         },
         "stochastic": {
-          "k": 95.5,
-          "d": 86.1
+          "k": 81.0,
+          "d": 82.7
         },
         "moving_averages": {
-          "ma5": 34.836,
-          "ma20": 34.526,
-          "ma60": 34.5667,
-          "ma120": 33.951,
-          "ma200": 32.7278
+          "ma5": 34.811,
+          "ma20": 34.4792,
+          "ma60": 34.5966,
+          "ma120": 33.9705,
+          "ma200": 32.7499
         },
         "support": [
           32.27
@@ -1013,15 +768,15 @@
         "resistance": [
           35.92
         ],
-        "weekly_ma20": 34.2928,
-        "monthly_ma12": 32.4191,
+        "weekly_ma20": 34.2766,
+        "monthly_ma12": 32.3921,
         "financials": {
           "market_cap": null,
-          "pe_ratio": 18.799019,
+          "pe_ratio": null,
           "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 2.98,
+          "dividend_yield": null,
           "revenue": null,
           "net_income": null,
           "operating_margin": null,
@@ -1035,25 +790,20 @@
           "earnings_date": "",
           "sector": "",
           "industry": "",
-          "description": "To pursue its goal, the fund generally invests in stocks that are included in the index. The index is designed to measure the performance of high dividend yielding stocks issued by U.S. companies that have a record of consistently paying dividends, selected for fundamental strength relative to their"
+          "description": ""
         },
         "institutional": [],
         "insider": [],
-        "options": {
-          "call_volume": 148,
-          "put_volume": 119,
-          "call_put_ratio": 1.24,
-          "expiry": "2026-12-31"
-        },
+        "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
+          "Investing $1,000 Per Month in 3 ETFs (SPY, VGT, and SCHD) Could Grow to $1 Million in 21 Years. Here's the Math.",
+          "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+          "SCHD And Social Security: A Couple Owes $350 In Tax, The Survivor $6,729. Move Money To A Roth Now?",
           "Same Cash For 10 Years: Dividend Fund SCHD Left $434,000 Less Than An S&P 500 Fund",
-          "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation",
-          "SCHD Beat the S&P 500 in 2026. Can It Do It Again in 2027?",
-          "5 Dividend ETFs Beating the S&P 500 in 2026, With Higher Yields",
-          "Need $8,000 A Month? $2 Million In Funds SCHD And SGOV Falls $2,400 Short"
+          "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation"
         ],
-        "collected_at": "2026-12-30T14:56:21.362325",
+        "collected_at": "2026-12-31T15:09:06.425576",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -1070,9 +820,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 34.95 vs 일봉 MA20 34.53 → 상승 · RSI 47.20(중립) · MACD 상승 · Stoch %K/%D 95.50/86.10(상승)",
-          "weeklyChart": "현재가 34.95 vs 주간 MA20(20주선) 34.29 → 상승 · 거래량(5일/20일) 비율 0.67(감소)",
-          "monthlyChart": "현재가 34.95 vs 월간 MA12(12개월선) 32.42 → 상승",
+          "dailyChart": "현재가 34.62 vs 일봉 MA20 34.48 → 상승 · RSI 53.80(중립) · MACD 상승 · Stoch %K/%D 81.00/82.70(하락)",
+          "weeklyChart": "현재가 34.62 vs 주간 MA20(20주선) 34.28 → 상승 · 거래량(5일/20일) 비율 0.68(감소)",
+          "monthlyChart": "현재가 34.62 vs 월간 MA12(12개월선) 32.39 → 상승",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -1084,9 +834,9 @@
           "bearCase": "(분석 준비 중)",
           "opinion": "매수",
           "opinionClass": "op-buy",
-          "opinionProb": 80,
-          "opinionSimple": "여러 지표가 대부분 좋은 방향을 가리키고 있어서 지금은 사기 좋은 흐름이에요. 다만 거래량이 적어서 힘은 약한 편이에요.",
-          "opinionSummary": "기술 신호 5/5 상승 (일봉↑, 주봉↑, 월봉↑, MACD↑, 스토캐스틱↑) → 매수 (확신도 80%). 다만 거래량이 평균보다 줄어 추세 힘은 약한 편."
+          "opinionProb": 70,
+          "opinionSimple": "전체적으로 나쁘지 않은 흐름이라 매수 쪽으로 보여요. 다만 거래량이 적어서 힘은 약한 편이에요.",
+          "opinionSummary": "기술 신호 4/5 상승 (일봉↑, 주봉↑, 월봉↑, MACD↑, 스토캐스틱↓) → 매수 (확신도 70%). 다만 거래량이 평균보다 줄어 추세 힘은 약한 편."
         }
       },
       "000660.KS": {
@@ -1097,10 +847,10 @@
         "change": -33000.0,
         "change_pct": -2.85,
         "high_52w": 2862937.5,
-        "low_52w": 637214.3125,
-        "volume_avg5": 2047095.0,
-        "volume_avg20": 2915878.0,
-        "volume_ratio": 0.702,
+        "low_52w": 637214.25,
+        "volume_avg5": 1994752.0,
+        "volume_avg20": 2902792.0,
+        "volume_ratio": 0.687,
         "rsi": 38.8,
         "macd": {
           "macd": -21194.7045,
@@ -1115,8 +865,8 @@
           "ma5": 1154000.0,
           "ma20": 1210850.0,
           "ma60": 1252789.6594,
-          "ma120": 1477962.3661,
-          "ma200": 1539739.2663
+          "ma120": 1477962.3682,
+          "ma200": 1539739.2684
         },
         "support": [
           1010436.81
@@ -1125,41 +875,41 @@
           1832520.38
         ],
         "weekly_ma20": 1407853.2812,
-        "monthly_ma12": 1474291.5208,
+        "monthly_ma12": 1474291.5312,
         "financials": {
-          "market_cap": 792614806749184,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 2.1138935,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 1.96,
-          "revenue": 269337164251136,
-          "net_income": 188904590278656,
-          "operating_margin": 0.745,
-          "profit_margin": 0.70137,
-          "debt_to_equity": 5.865,
-          "current_ratio": 3.115,
-          "roe": 0.92541003,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 2691639.5,
-          "analyst_rating": 1.34146,
-          "earnings_date": "1793080800",
-          "sector": "Technology",
-          "industry": "Semiconductors",
-          "description": "SK hynix Inc. through its subsidiaries, engages in research, develops, manufactures, distributes, and sells semiconductor devices in Korea, China, rest of Asia, the United States, Europe, and internationally. It offers DRAM, such as server memory, graphics memory, mobile memory, PC memory, consumer "
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
         "institutional": [],
         "insider": [],
         "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.",
-          "SK Hynix (SKHY) Faces Fresh DRAM Competition After Regulatory Shift",
-          "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
-          "Wall Street Sees 81% Upside for Micron Despite 17% Slide",
-          "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom"
+          "“China Needs Memory Chips From the United States,” Says Ex-Ambassador Nicholas Burns. Micron Is Now a Bargaining Chip",
+          "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
+          "Omdia Forecasts Memory Chip Prices to Fall From 2028 as Production Growth Outpaces Demand",
+          "SK Hynix to spend nearly $7bn on ASML DUV scanners",
+          "Nvidia, Micron and Others Are “About Two-Thirds of the Expected Earnings Growth” in the S&P 500, per Dan Nathan"
         ],
-        "collected_at": "2026-12-30T14:56:22.730966",
+        "collected_at": "2026-12-31T15:09:07.772042",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -1177,8 +927,8 @@
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 1,124,000.00 vs 일봉 MA20 1,210,850.00 → 하락 · RSI 38.80(중립) · MACD 하락 · Stoch %K/%D 10.90/17.70(하락)",
-          "weeklyChart": "현재가 1,124,000.00 vs 주간 MA20(20주선) 1,407,853.28 → 하락 · 거래량(5일/20일) 비율 0.70(감소)",
-          "monthlyChart": "현재가 1,124,000.00 vs 월간 MA12(12개월선) 1,474,291.52 → 하락",
+          "weeklyChart": "현재가 1,124,000.00 vs 주간 MA20(20주선) 1,407,853.28 → 하락 · 거래량(5일/20일) 비율 0.69(감소)",
+          "monthlyChart": "현재가 1,124,000.00 vs 월간 MA12(12개월선) 1,474,291.53 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -1203,10 +953,10 @@
         "change": -5000.0,
         "change_pct": -2.76,
         "high_52w": 355930.2188,
-        "low_52w": 117483.8125,
-        "volume_avg5": 15081725.0,
-        "volume_avg20": 16848409.0,
-        "volume_ratio": 0.895,
+        "low_52w": 117483.8203,
+        "volume_avg5": 14657001.0,
+        "volume_avg20": 16742228.0,
+        "volume_ratio": 0.875,
         "rsi": 44.7,
         "macd": {
           "macd": -4517.6608,
@@ -1222,7 +972,7 @@
           "ma20": 182310.0,
           "ma60": 201765.0,
           "ma120": 228191.6861,
-          "ma200": 238953.6293
+          "ma200": 238953.6292
         },
         "support": [
           170700.0
@@ -1231,57 +981,41 @@
           280634.88
         ],
         "weekly_ma20": 221311.7422,
-        "monthly_ma12": 230377.9831,
+        "monthly_ma12": 230377.9818,
         "financials": {
-          "market_cap": 1146750362451968,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 2.330689,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 10.16,
-          "revenue": 594463470649344,
-          "net_income": 189253556371456,
-          "operating_margin": 0.46132,
-          "profit_margin": 0.35808998,
-          "debt_to_equity": 2.799,
-          "current_ratio": 3.098,
-          "roe": 0.41577,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 418777.78,
-          "analyst_rating": 1.36111,
-          "earnings_date": "1793167200",
-          "sector": "Technology",
-          "industry": "Consumer Electronics",
-          "description": "Samsung Electronics Co., Ltd. engages in the consumer electronics, information technology and mobile communications, and device solutions businesses worldwide. The company operates through four divisions: Device eXperience (DX), Device Solutions (DS), SDC, and Harman. The company offers smartphones,"
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
-        "institutional": [
-          {
-            "holder": "Aristotle Capital Management, LLC",
-            "shares": 684837,
-            "pct": 0.0
-          },
-          {
-            "holder": "RNC Capital Management LLC",
-            "shares": 936,
-            "pct": 0.0
-          },
-          {
-            "holder": "Chickasaw Capital Management, LLC",
-            "shares": 15000,
-            "pct": 0.0
-          }
-        ],
+        "institutional": [],
         "insider": [],
         "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
-          "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
-          "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.",
-          "Everyone Is Investing in NVIDIA. Washington Just Put Another AI Giant’s €3.3 Billion Service Business in the Spotlight",
-          "SK Hynix Stock Gains After $7 Billion ASML Equipment Deal",
-          "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report"
+          "Apple Reportedly Agrees to Pay Samsung 30% More for Memory Chips",
+          "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
+          "Netlist's $105M Q3 Revenue: Can Licensing Sustain the Surge?",
+          "Omdia Forecasts Memory Chip Prices to Fall From 2028 as Production Growth Outpaces Demand",
+          "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B"
         ],
-        "collected_at": "2026-12-30T14:56:24.247962",
+        "collected_at": "2026-12-31T15:09:08.989544",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -1299,7 +1033,7 @@
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 176,100.00 vs 일봉 MA20 182,310.00 → 하락 · RSI 44.70(중립) · MACD 상승 · Stoch %K/%D 37.60/47.70(하락)",
-          "weeklyChart": "현재가 176,100.00 vs 주간 MA20(20주선) 221,311.74 → 하락 · 거래량(5일/20일) 비율 0.90(보통)",
+          "weeklyChart": "현재가 176,100.00 vs 주간 MA20(20주선) 221,311.74 → 하락 · 거래량(5일/20일) 비율 0.88(보통)",
           "monthlyChart": "현재가 176,100.00 vs 월간 MA12(12개월선) 230,377.98 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
@@ -1326,9 +1060,9 @@
         "change_pct": -3.22,
         "high_52w": 1537000.0,
         "low_52w": 575000.0,
-        "volume_avg5": 114138.0,
-        "volume_avg20": 137556.0,
-        "volume_ratio": 0.83,
+        "volume_avg5": 111498.0,
+        "volume_avg20": 136896.0,
+        "volume_ratio": 0.814,
         "rsi": 56.2,
         "macd": {
           "macd": 12204.7718,
@@ -1353,26 +1087,26 @@
         "weekly_ma20": 846100.0,
         "monthly_ma12": 1040166.6667,
         "financials": {
-          "market_cap": 38516989886464,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 14.509275,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 0.9,
-          "revenue": 29519027109888,
-          "net_income": 1462558392320,
-          "operating_margin": 0.112110004,
-          "profit_margin": 0.04955,
-          "debt_to_equity": 88.241,
-          "current_ratio": 0.998,
-          "roe": 0.14987999,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 1231428.6,
-          "analyst_rating": 1.40909,
-          "earnings_date": "1793253600",
-          "sector": "Industrials",
-          "industry": "Aerospace & Defense",
-          "description": "Hanwha Aerospace Co., Ltd. engages in the development, production, and maintenance of aircraft engines worldwide. The company offers space launch vehicle; satellite services, such as earth observation and satellite communication; fixed and rotary wing engines, guided missile engines, electric propul"
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
         "institutional": [],
         "insider": [],
@@ -1385,7 +1119,7 @@
           "Here’s Why Venture Global (VG) Is One of the Best Multibagger Stocks to Buy in 2026",
           "Venture Global Q1 Earnings Call Highlights"
         ],
-        "collected_at": "2026-12-30T14:56:25.647863",
+        "collected_at": "2026-12-31T15:09:10.308772",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -1403,7 +1137,7 @@
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 752,000.00 vs 일봉 MA20 709,350.00 → 상승 · RSI 56.20(중립) · MACD 상승 · Stoch %K/%D 77.80/83.20(하락)",
-          "weeklyChart": "현재가 752,000.00 vs 주간 MA20(20주선) 846,100.00 → 하락 · 거래량(5일/20일) 비율 0.83(감소)",
+          "weeklyChart": "현재가 752,000.00 vs 주간 MA20(20주선) 846,100.00 → 하락 · 거래량(5일/20일) 비율 0.81(감소)",
           "monthlyChart": "현재가 752,000.00 vs 월간 MA12(12개월선) 1,040,166.67 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
@@ -1430,9 +1164,9 @@
         "change_pct": -0.16,
         "high_52w": 738095.0625,
         "low_52w": 245111.0,
-        "volume_avg5": 891794.0,
-        "volume_avg20": 728366.0,
-        "volume_ratio": 1.224,
+        "volume_avg5": 881474.0,
+        "volume_avg20": 725786.0,
+        "volume_ratio": 1.215,
         "rsi": 71.3,
         "macd": {
           "macd": 11135.337,
@@ -1448,48 +1182,48 @@
           "ma20": 287425.0,
           "ma60": 286220.7872,
           "ma120": 338869.298,
-          "ma200": 424452.1496
+          "ma200": 424452.1499
         },
         "support": [
           245111.0
         ],
         "resistance": [],
         "weekly_ma20": 317120.1961,
-        "monthly_ma12": 442251.0807,
+        "monthly_ma12": 442251.0859,
         "financials": {
-          "market_cap": 83423959973888,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 7.953488,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 3.14,
-          "revenue": 187103052824576,
-          "net_income": 6098114838528,
-          "operating_margin": 0.05205,
-          "profit_margin": 0.040560003,
-          "debt_to_equity": 135.353,
-          "current_ratio": 1.363,
-          "roe": 0.06759,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 476369.03,
-          "analyst_rating": 1.65625,
-          "earnings_date": "1793253600",
-          "sector": "Consumer Cyclical",
-          "industry": "Auto Manufacturers",
-          "description": "Hyundai Motor Company, together with its subsidiaries, manufactures and distributes motor vehicles and parts. The company operates through Vehicle, Finance, and Others segments. It offers cars under the ELANTRA, SONATA, AZERA, i30, ACCENT, i20, and i10 names; eco vehicles under the IONIQ 9, NEXO, PA"
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
         "institutional": [],
         "insider": [],
         "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
+          "Market Chatter: Trump Reportedly Signs China Vehicle Ban Into Law",
+          "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
           "Toyota Could Challenge GM For US Market Lead By 2027, Hyundai Eyes Ford’s Spot, Says Former Ford CEO",
           "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
-          "Toyota vs Hyundai: valuation verdict for global auto stocks",
-          "Hyundai Motor Stock And 2 Korean Manufacturers With An Edge From EU Local Production",
-          "KB Securities Sets an 800,000 Won Target as Hyundai Stock Soars 15% on Atlas"
+          "Toyota vs Hyundai: valuation verdict for global auto stocks"
         ],
-        "collected_at": "2026-12-30T14:56:27.155085",
+        "collected_at": "2026-12-31T15:09:11.723356",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -1508,7 +1242,7 @@
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 317,500.00 vs 일봉 MA20 287,425.00 → 상승 · RSI 71.30(과매수) · MACD 상승 · Stoch %K/%D 74.10/71.50(상승)",
           "weeklyChart": "현재가 317,500.00 vs 주간 MA20(20주선) 317,120.20 → 상승 · 거래량(5일/20일) 비율 1.22(증가)",
-          "monthlyChart": "현재가 317,500.00 vs 월간 MA12(12개월선) 442,251.08 → 하락",
+          "monthlyChart": "현재가 317,500.00 vs 월간 MA12(12개월선) 442,251.09 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -1534,9 +1268,9 @@
         "change_pct": -0.18,
         "high_52w": 136400.0,
         "low_52w": 39700.0,
-        "volume_avg5": 2685018.0,
-        "volume_avg20": 2452758.0,
-        "volume_ratio": 1.095,
+        "volume_avg5": 2650783.0,
+        "volume_avg20": 2444200.0,
+        "volume_ratio": 1.085,
         "rsi": 67.1,
         "macd": {
           "macd": 1413.9436,
@@ -1561,26 +1295,26 @@
         "weekly_ma20": 63527.5,
         "monthly_ma12": 83066.6667,
         "financials": {
-          "market_cap": 35663609069568,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 60.562534,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 0.0,
-          "revenue": 18295287709696,
-          "net_income": 217454002176,
-          "operating_margin": 0.05289,
-          "profit_margin": 0.01189,
-          "debt_to_equity": 64.85,
-          "current_ratio": 0.997,
-          "roe": 0.03032,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 102298.82,
-          "analyst_rating": 1.5,
+          "analyst_target": null,
+          "analyst_rating": null,
           "earnings_date": "",
-          "sector": "Industrials",
-          "industry": "Specialty Industrial Machinery",
-          "description": "Doosan Enerbility Co., Ltd. operates as an energy company in South Korea, the Americas, Asia, the Middle East, Europe, and internationally. The company offers new energy solutions, including wind power solutions, gas turbines for power generation, small modular reactors, hydrogen energy, and energy "
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
         "institutional": [],
         "insider": [],
@@ -1593,7 +1327,7 @@
           "Not Oklo. Not X-Energy. This SMR Stock Just Signed a Contract to Start Building Reactor Components.",
           "NuScale Rebounds 14% on Narrower-Than-Expected Q3 Loss as CEO Says “We Are Manufacturing”"
         ],
-        "collected_at": "2026-12-30T14:56:28.746392",
+        "collected_at": "2026-12-31T15:09:12.941542",
         "analysis": {
           "businessModel": "(분석 준비 중)",
           "industryOutlook": "(분석 준비 중)",
@@ -1611,7 +1345,7 @@
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 55,800.00 vs 일봉 MA20 51,160.00 → 상승 · RSI 67.10(중립) · MACD 상승 · Stoch %K/%D 84.00/77.20(상승)",
-          "weeklyChart": "현재가 55,800.00 vs 주간 MA20(20주선) 63,527.50 → 하락 · 거래량(5일/20일) 비율 1.09(보통)",
+          "weeklyChart": "현재가 55,800.00 vs 주간 MA20(20주선) 63,527.50 → 하락 · 거래량(5일/20일) 비율 1.08(보통)",
           "monthlyChart": "현재가 55,800.00 vs 월간 MA12(12개월선) 83,066.67 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
@@ -1695,7 +1429,7 @@
         "options": {},
         "earnings_dates": [],
         "recent_news_titles": [],
-        "collected_at": "2026-12-30T14:56:30.391672",
+        "collected_at": "2026-12-31T15:09:14.136357",
         "cost_basis": 889.2,
         "pnl_pct": 5.26,
         "analysis": {
@@ -1736,38 +1470,38 @@
       "365340.KS": {
         "ticker": "365340.KS",
         "name": "성일하이텍",
-        "price": 18730.0,
-        "prev_close": 17030.0,
-        "change": 1700.0,
-        "change_pct": 9.98,
+        "price": 18920.0,
+        "prev_close": 18730.0,
+        "change": 190.0,
+        "change_pct": 1.01,
         "high_52w": 84500.0,
         "low_52w": 17030.0,
-        "volume_avg5": 88129.0,
-        "volume_avg20": 39511.0,
-        "volume_ratio": 2.23,
-        "rsi": 23.5,
+        "volume_avg5": 61387.0,
+        "volume_avg20": 40575.0,
+        "volume_ratio": 1.513,
+        "rsi": 25.9,
         "macd": {
-          "macd": -1753.7786,
-          "signal": -1490.3237,
-          "hist": -263.4548
+          "macd": -1701.5863,
+          "signal": -1532.5762,
+          "hist": -169.0101
         },
         "stochastic": {
-          "k": 30.0,
-          "d": 16.1
+          "k": 32.3,
+          "d": 23.8
         },
         "moving_averages": {
-          "ma5": 18094.0,
-          "ma20": 21423.5,
-          "ma60": 26130.3333,
-          "ma120": 30063.5,
-          "ma200": 42426.35
+          "ma5": 18130.0,
+          "ma20": 21209.5,
+          "ma60": 25817.3333,
+          "ma120": 29902.0,
+          "ma200": 42244.45
         },
         "support": [],
         "resistance": [
           39100.0
         ],
-        "weekly_ma20": 28819.0,
-        "monthly_ma12": 45910.8333,
+        "weekly_ma20": 28828.5,
+        "monthly_ma12": 45926.6667,
         "financials": {
           "market_cap": null,
           "pe_ratio": null,
@@ -1795,8 +1529,8 @@
         "options": {},
         "earnings_dates": [],
         "recent_news_titles": [],
-        "collected_at": "2026-12-30T14:56:32.029895",
-        "cost_basis": 17793.5,
+        "collected_at": "2026-12-31T15:09:15.205128",
+        "cost_basis": 17974.0,
         "pnl_pct": 5.26,
         "analysis": {
           "businessModel": "(분석 준비 중)",
@@ -1814,9 +1548,9 @@
           "shortRatio": "(분석 준비 중)",
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
-          "dailyChart": "현재가 18,730.00 vs 일봉 MA20 21,423.50 → 하락 · RSI 23.50(과매도) · MACD 하락 · Stoch %K/%D 30.00/16.10(상승)",
-          "weeklyChart": "현재가 18,730.00 vs 주간 MA20(20주선) 28,819.00 → 하락 · 거래량(5일/20일) 비율 2.23(증가)",
-          "monthlyChart": "현재가 18,730.00 vs 월간 MA12(12개월선) 45,910.83 → 하락",
+          "dailyChart": "현재가 18,920.00 vs 일봉 MA20 21,209.50 → 하락 · RSI 25.90(과매도) · MACD 하락 · Stoch %K/%D 32.30/23.80(상승)",
+          "weeklyChart": "현재가 18,920.00 vs 주간 MA20(20주선) 28,828.50 → 하락 · 거래량(5일/20일) 비율 1.51(증가)",
+          "monthlyChart": "현재가 18,920.00 vs 월간 MA12(12개월선) 45,926.67 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
           "fairValue": "(분석 준비 중)",
@@ -1842,9 +1576,9 @@
         "change_pct": 3.04,
         "high_52w": 429500.0,
         "low_52w": 192600.0,
-        "volume_avg5": 160445.0,
-        "volume_avg20": 200897.0,
-        "volume_ratio": 0.799,
+        "volume_avg5": 155746.0,
+        "volume_avg20": 199722.0,
+        "volume_ratio": 0.78,
         "rsi": 67.4,
         "macd": {
           "macd": 11894.6408,
@@ -1869,26 +1603,26 @@
         "weekly_ma20": 252125.0,
         "monthly_ma12": 300154.0182,
         "financials": {
-          "market_cap": 22543230566400,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 14.096915,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 0.72,
-          "revenue": 51801806077952,
-          "net_income": -2854607912960,
-          "operating_margin": -0.01832,
-          "profit_margin": -0.04401,
-          "debt_to_equity": 81.585,
-          "current_ratio": 1.293,
-          "roe": -0.08299,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 351000.0,
+          "analyst_target": null,
           "analyst_rating": null,
-          "earnings_date": "1793858400",
-          "sector": "Basic Materials",
-          "industry": "Chemicals",
-          "description": "LG Chem, Ltd., together with its subsidiaries, operates as a chemical company in Korea, China, Asia/Oceania, the United States, Europe, and internationally. It offers ethylene-based synthetic resin products, such as ethylene vinyl acetate, high density polyethylene, low density polyethylene, linear "
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
         "institutional": [],
         "insider": [],
@@ -1901,7 +1635,7 @@
           "What Does Rhythm Pharmaceuticals (RYTM) Mean With A $750 Million Financing Deal?",
           "Rhythm Pharmaceuticals (RYTM) Dropped, So What Is Behind The Fresh Attention?"
         ],
-        "collected_at": "2026-12-30T14:56:33.352089",
+        "collected_at": "2026-12-31T15:09:16.567671",
         "cost_basis": 273600.0,
         "pnl_pct": 5.26,
         "analysis": {
@@ -1921,7 +1655,7 @@
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 288,000.00 vs 일봉 MA20 256,150.00 → 상승 · RSI 67.40(중립) · MACD 상승 · Stoch %K/%D 82.90/88.40(하락)",
-          "weeklyChart": "현재가 288,000.00 vs 주간 MA20(20주선) 252,125.00 → 상승 · 거래량(5일/20일) 비율 0.80(감소)",
+          "weeklyChart": "현재가 288,000.00 vs 주간 MA20(20주선) 252,125.00 → 상승 · 거래량(5일/20일) 비율 0.78(감소)",
           "monthlyChart": "현재가 288,000.00 vs 월간 MA12(12개월선) 300,154.02 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
@@ -1948,9 +1682,9 @@
         "change_pct": 0.64,
         "high_52w": 712000.0,
         "low_52w": 262500.0,
-        "volume_avg5": 500744.0,
-        "volume_avg20": 495372.0,
-        "volume_ratio": 1.011,
+        "volume_avg5": 495582.0,
+        "volume_avg20": 494082.0,
+        "volume_ratio": 1.003,
         "rsi": 52.7,
         "macd": {
           "macd": -4308.4819,
@@ -1977,39 +1711,39 @@
         "weekly_ma20": 497100.0,
         "monthly_ma12": 509166.6667,
         "financials": {
-          "market_cap": 37261433372672,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 26.977352,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 0.0,
-          "revenue": 15766902538240,
-          "net_income": 579181084672,
-          "operating_margin": -0.01482,
-          "profit_margin": 0.03743,
-          "debt_to_equity": 34.809,
-          "current_ratio": 1.197,
-          "roe": 0.03971,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 732241.4,
-          "analyst_rating": 1.75862,
-          "earnings_date": "1793253600",
-          "sector": "Industrials",
-          "industry": "Electrical Equipment & Parts",
-          "description": "Samsung SDI Co., Ltd. manufactures and sells batteries in South Korea, Europe, China, North America, Southeast Asia, and internationally. The company operates through Energy Solutions and Electronic Materials segments. It offers automotive battery, ESS (Energy Storage System), small-sized li-ion bat"
+          "analyst_target": null,
+          "analyst_rating": null,
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
         "institutional": [],
         "insider": [],
         "options": {},
         "earnings_dates": [],
         "recent_news_titles": [
+          "Stellantis exits StarPlus Energy in $812m deal with Samsung SDI",
+          "Stellantis exits StarPlus Energy in $812m deal with Samsung SDI",
+          "Sector Update: Consumer Stocks Lower in Afternoon Trading",
           "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
-          "Stellantis Exits StarPlus Energy Battery Venture With Samsung SDI – Stock On Track To Record Worst Year Since Listing",
-          "Stellantis Wants More Financial Flexibility — Another EV Battery Venture Is on the Way Out",
-          "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-          "Stellantis agrees to sell 49% of StarPlus Energy to Samsung SDI; shares climb"
+          "Stellantis Exits StarPlus Energy Battery Venture With Samsung SDI – Stock On Track To Record Worst Year Since Listing"
         ],
-        "collected_at": "2026-12-30T14:56:34.753489",
+        "collected_at": "2026-12-31T15:09:17.780305",
         "cost_basis": 449825.0,
         "pnl_pct": 5.26,
         "analysis": {
@@ -2029,7 +1763,7 @@
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 473,500.00 vs 일봉 MA20 461,275.00 → 상승 · RSI 52.70(중립) · MACD 상승 · Stoch %K/%D 75.30/51.70(상승)",
-          "weeklyChart": "현재가 473,500.00 vs 주간 MA20(20주선) 497,100.00 → 하락 · 거래량(5일/20일) 비율 1.01(보통)",
+          "weeklyChart": "현재가 473,500.00 vs 주간 MA20(20주선) 497,100.00 → 하락 · 거래량(5일/20일) 비율 1.00(보통)",
           "monthlyChart": "현재가 473,500.00 vs 월간 MA12(12개월선) 509,166.67 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
@@ -2054,11 +1788,11 @@
         "prev_close": 282500.0,
         "change": 10000.0,
         "change_pct": 3.54,
-        "high_52w": 525035.75,
+        "high_52w": 525035.6875,
         "low_52w": 240548.2812,
-        "volume_avg5": 185871.0,
-        "volume_avg20": 218227.0,
-        "volume_ratio": 0.852,
+        "volume_avg5": 181905.0,
+        "volume_avg20": 217236.0,
+        "volume_ratio": 0.837,
         "rsi": 56.0,
         "macd": {
           "macd": 3627.1955,
@@ -2074,7 +1808,7 @@
           "ma20": 276000.0,
           "ma60": 275342.7711,
           "ma120": 295771.9483,
-          "ma200": 329458.5402
+          "ma200": 329458.539
         },
         "support": [
           240548.28
@@ -2083,26 +1817,26 @@
         "weekly_ma20": 290731.6367,
         "monthly_ma12": 335381.6771,
         "financials": {
-          "market_cap": 22119077380096,
+          "market_cap": null,
           "pe_ratio": null,
-          "forward_pe": 10.768188,
+          "forward_pe": null,
           "pb_ratio": null,
           "eps": null,
-          "dividend_yield": 2.83,
-          "revenue": 73117749739520,
-          "net_income": 1168096362496,
-          "operating_margin": 0.03428,
-          "profit_margin": 0.01598,
-          "debt_to_equity": 44.201,
-          "current_ratio": 2.062,
-          "roe": 0.021710001,
+          "dividend_yield": null,
+          "revenue": null,
+          "net_income": null,
+          "operating_margin": null,
+          "profit_margin": null,
+          "debt_to_equity": null,
+          "current_ratio": null,
+          "roe": null,
           "short_ratio": null,
-          "analyst_target": 415500.0,
+          "analyst_target": null,
           "analyst_rating": null,
-          "earnings_date": "1793599200",
-          "sector": "Basic Materials",
-          "industry": "Steel",
-          "description": "POSCO Holdings Inc., together with its subsidiaries, operates as an integrated steel producer in Korea and internationally. It operates through six segments: Steel, Trading, Construction, Logistics and Others, Green Materials and Energy, and Others. The company engages in the production, import, sal"
+          "earnings_date": "",
+          "sector": "",
+          "industry": "",
+          "description": ""
         },
         "institutional": [],
         "insider": [],
@@ -2115,7 +1849,7 @@
           "POSCO acquires 30% stake in MinRes lithium venture",
           "ITT (ITT) Up 18.9% Since Last Earnings Report: Can It Continue?"
         ],
-        "collected_at": "2026-12-30T14:56:36.201609",
+        "collected_at": "2026-12-31T15:09:19.019478",
         "cost_basis": 277875.0,
         "pnl_pct": 5.26,
         "analysis": {
@@ -2135,7 +1869,7 @@
           "earningsDate": "(분석 준비 중)",
           "events": "(분석 준비 중)",
           "dailyChart": "현재가 292,500.00 vs 일봉 MA20 276,000.00 → 상승 · RSI 56.00(중립) · MACD 상승 · Stoch %K/%D 94.30/64.90(상승)",
-          "weeklyChart": "현재가 292,500.00 vs 주간 MA20(20주선) 290,731.64 → 상승 · 거래량(5일/20일) 비율 0.85(보통)",
+          "weeklyChart": "현재가 292,500.00 vs 주간 MA20(20주선) 290,731.64 → 상승 · 거래량(5일/20일) 비율 0.84(감소)",
           "monthlyChart": "현재가 292,500.00 vs 월간 MA12(12개월선) 335,381.68 → 하락",
           "support": "(분석 준비 중)",
           "resistance": "(분석 준비 중)",
@@ -2148,9 +1882,9 @@
           "bearCase": "(분석 준비 중)",
           "opinion": "매수",
           "opinionClass": "op-buy",
-          "opinionProb": 75,
-          "opinionSimple": "전체적으로 나쁘지 않은 흐름이라 매수 쪽으로 보여요.",
-          "opinionSummary": "기술 신호 4/5 상승 (일봉↑, 주봉↑, 월봉↓, MACD↑, 스토캐스틱↑) → 매수 (확신도 75%)."
+          "opinionProb": 70,
+          "opinionSimple": "전체적으로 나쁘지 않은 흐름이라 매수 쪽으로 보여요. 다만 거래량이 적어서 힘은 약한 편이에요.",
+          "opinionSummary": "기술 신호 4/5 상승 (일봉↑, 주봉↑, 월봉↓, MACD↑, 스토캐스틱↑) → 매수 (확신도 70%). 다만 거래량이 평균보다 줄어 추세 힘은 약한 편."
         }
       }
     }
